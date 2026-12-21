@@ -1,0 +1,25 @@
+
+/*
+ * CSD-420 Module 7
+ * External CSS stylesheet
+ * Martha Guzman
+ */
+
+/* White fill with a black outline */
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+}
+
+/* Red fill and black outline */
+#redcircle {
+    -fx-fill: red;
+    -fx-stroke: black;
+}
+
+/* Green fill and black outline */
+#greencircle {
+    -fx-fill: green;
+    -fx-stroke: black;
+}
+
